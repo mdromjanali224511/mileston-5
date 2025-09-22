@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    .color{
+      background-color: gainsboro;
+      border-radius: 10px;
+      box-shadow: 10px;
+      padding: 5px;
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="max-w-5xl mx-auto">
+    <div>
+         <nav class="bg-white p-3 rounded-md shadow-xl flex justify-between items-center">
+      <div class="flex gap-3 items-center">
+        <img src="./assets/logo.png" alt="">
+        <h1 class="text-xl font-bold"><span class="text-gray-400">Dev</span>Board</h1>
+      </div>
+      <div class="flex gap-3 items-center ">
+        <img src="./assets/checkbox.png" alt="">
+        <strong id="teyis">23</strong>
+        <button id="themes" class="p-3 btn"><img src="./assets/theme-btn.png" alt=""></button>
+      </div>
+    </nav>
+    <!-- second nav -->
+    <section class="bg-white p-3 rounded-md my-5 grid grid-cols-4 gap-3">
+      <!-- firsth col -->
+      <div class="flex gap-2 bg-white rounded-md shadow-xl p-3">
+        <div class="bg-white rounded-full p-3">
+          <img src="./assets/checkbox.png" alt="">
+        </div>
+        <div>
+          <b>text Areange</b><br>
+          <b id="pach">05</b>
+        </div>
+      </div>
+      <!-- second col -->
+     <button id="secondwindwo">
+       <div class="bg-linear-to-t from-sky-500 to-indigo-500 rounded-md shadow-md col-span-2 grid p-5">
+        <div class="flex gap-3">
+          <img class="h-15" src="./assets/board.png" alt="">
+          <h2>Discover something <br> new today!</h2>
+        </div>
+      </div>
+     </button>
+      <!-- third col -->
+      <div class="bg-white shadow-xl rounded-md p-3 flex">
+        <img class=" bg-white p-5" src="./assets/calender.png" alt="">
+        <h1 id="carentdate" class="text-xl mt-3"></h1>
+      </div>
+    </section>
+  </section>
+
+  <header class="bg-white grid grid-cols-4 max-w-5xl mx-auto py-5 px-5 gap-5">
+    <!-- main body -->
+    <main class="bg-white my-5 grid grid-cols-3 col-span-3 gap-3 -mt-10">
+      
+      <!-- first card -->
+      <div class="bg-gray-300 rounded-xl shadow-xl p-3">
+        <h1 class="p-3 rounded-xl shadow-md bg-white inline-block">ShopeEase</h1>
+        <h1 id="fixbtnEssue" class="my-3">Fix Mobile Button Issue</h1>
+        <p class="bg-white rounded-md p-3">Debug Using Chrome DevTools check for overloppi..</p>
+        <div class="flex justify-between items-center mt-2">
+          <div>
+            <p>Deadline</p>
+          <b>21 March 2025</b>
+          </div>
+          <button id="firstbtn" class=" btn bg-blue-800 p-2 rounded-xl shadow-md text-white">Completed</button>
+        </div>
+      </div>
+      <!-- second card -->
+      <div class="bg-gray-300 rounded-xl shadow-xl p-3">
+        <h1 class="p-3 rounded-xl shadow-md bg-white inline-block">ShopeEase</h1>
+        <h1 id="secondfixble" class="my-3 ">oter wise tomarakew noro</h1>
+        <p class="bg-white rounded-md p-3">Debug Using Chrome DevTools check for overloppi..</p>
+        <div class="flex justify-between items-center mt-2">
+          <div>
+            <p>Deadline</p>
+          <b>21 March 2025</b>
+          </div>
+          <button id="secondbtn" class=" btn bg-blue-800 p-2 rounded-xl shadow-md text-white">Completed</button>
+        </div>
+      </div>
+      <!-- third card -->
+      <div class="bg-gray-300 rounded-xl shadow-xl p-3">
+        <h1 class="p-3 rounded-xl shadow-md bg-white inline-block">ShopeEase</h1>
+        <h1 class="my-3">Fix Mobile Button Issue</h1>
+        <p class="bg-white rounded-md p-3">Debug Using Chrome DevTools check for overloppi..</p>
+        <div class="flex justify-between items-center mt-2">
+          <div>
+            <p>Deadline</p>
+          <b>21 March 2025</b>
+          </div>
+          <button id="thirdbtn" class=" btn bg-blue-800 p-2 rounded-xl shadow-md text-white">Completed</button>
+        </div>
+      </div>
+      <!-- four card -->
+      <div class="bg-gray-300 rounded-xl shadow-xl p-3">
+        <h1 class="p-3 rounded-xl shadow-md bg-white inline-block">ShopeEase</h1>
+        <h1 class="my-3">Fix Mobile Button Issue</h1>
+        <p class="bg-white rounded-md p-3">Debug Using Chrome DevTools check for overloppi..</p>
+        <div class="flex justify-between items-center mt-2">
+          <div>
+            <p>Deadline</p>
+          <b>21 March 2025</b>
+          </div>
+          <button id="forth" class=" btn bg-blue-800 p-2 rounded-xl shadow-md text-white">Completed</button>
+        </div>
+      </div>
+      <!-- five card -->
+      <div class="bg-gray-300 rounded-xl shadow-xl p-3">
+        <h1 class="p-3 rounded-xl shadow-md bg-white inline-block">ShopeEase</h1>
+        <h1 class="my-3">Fix Mobile Button Issue</h1>
+        <p class="bg-white rounded-md p-3">Debug Using Chrome DevTools check for overloppi..</p>
+        <div class="flex justify-between items-center mt-2">
+          <div>
+            <p>Deadline</p>
+          <b>21 March 2025</b>
+          </div>
+          <button id="fifthbtn" class=" btn bg-blue-800 p-2 rounded-xl shadow-md text-white">Completed</button>
+        </div>
+      </div>
+      <!-- six card -->
+      <div class="bg-gray-300 rounded-xl shadow-xl p-3">
+        <h1 class="p-3 rounded-xl shadow-md bg-white inline-block">ShopeEase</h1>
+        <h1 class="my-3">Fix Mobile Button Issue</h1>
+        <p class="bg-white rounded-md p-3">Debug Using Chrome DevTools check for overloppi..</p>
+        <div class="flex justify-between items-center mt-2">
+          <div>
+            <p>Deadline</p>
+          <b>21 March 2025</b>
+          </div>
+          <button id="sixthbtn" class=" btn bg-blue-800 p-2 rounded-xl shadow-md text-white">Completed</button>
+        </div>
+      </div>
+    </main>
+    </div>
+    <article class="bg-white rounded-xl shadow-md p-5 text-center  mx-auto -mt-42">
+       <div>
+       <div class="flex gap-2 items-center">
+         <img src="./assets/activity.png" alt="">
+        <strong>activity Log</strong>
+       </div>
+       <button id="removebutnn" class="btn my-3 bg-blue-700 rounded-md shadow-md p-3 text-white">Clear History</button>
+      </div>
+      <div id="deletHistory" class="mt-5">
+
+      </div>
+    </article>
+  </header>
+  <script>
+
+
+  </script>
+  <script src="./button.js"></script>
+  <script src="utilities.js"></script>
+</body>
+
+</html>
